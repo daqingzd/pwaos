@@ -1,6 +1,6 @@
 {
   "name": "@pwaos.net/runtime-win32-x64",
-  "version": "0.2.4",
+  "version": "0.2.11",
   "description": "PwaOS Runtime binary for win32 x64 (upstream win-x86 payload, runs via WOW64)",
   "license": "MIT",
   "homepage": "https://www.pwaos.net",
@@ -23,7 +23,7 @@
     "README.md"
   ],
   "scripts": {
-    "build": "node ../../scripts/build-platform-pkg.js"
+    "build": "node ../../../scripts/build-platform-pkg.js"
   },
   "publishConfig": {
     "access": "public"

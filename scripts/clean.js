@@ -182,9 +182,8 @@ function collectTargets(opts) {
     const pf = pkg('runtime-client-api', 'prebuilds', f);
     if (fs.existsSync(pf)) add('generated prebuild (runtime-client-api/prebuilds/)', pf);
   }
-  add('SEA bundle artifacts (browser/sea/out/)', pkg('browser', 'sea', 'out'));
-  add('SEA prep blob (browser/sea/sea-prep.blob)',
-    pkg('browser', 'sea', 'sea-prep.blob'));
+  // The browser package moved out of the monorepo (2026-12-06, now
+  // /workspace/iop/npmjs/browser) - its SEA artifacts live there.
 
   // 4. npm pack tarballs.
   for (const t of findTarballs()) add('npm pack tarball', t);
@@ -197,9 +196,6 @@ function collectTargets(opts) {
     const locales = pkg(name, 'runtime', 'locales');
     if (fs.existsSync(locales)) add('server-run locales/ (runtime/locales)', locales);
   }
-
-  // 7. Browser app run-state.
-  add('browser app data (browser/.pwaos-data/)', pkg('browser', '.pwaos-data'));
 
   return targets;
 }
