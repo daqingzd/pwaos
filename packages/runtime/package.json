@@ -1,6 +1,6 @@
 {
   "name": "@pwaos.net/runtime",
-  "version": "0.2.13",
+  "version": "0.2.15",
   "description": "PwaOS Runtime distribution package.",
   "license": "MIT",
   "files": [
@@ -26,7 +26,7 @@
     "url": "https://github.com/daqingzd/pwaos/issues"
   },
   "engines": {
-    "node": ">=16"
+    "node": ">=16.12.0"
   },
   "author": {
     "name": "daqingzd",
